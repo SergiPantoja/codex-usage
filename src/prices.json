@@ -1,8 +1,8 @@
 {
-  "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/ac7674625ceed298d6c411cc964f23aded63989d/model_prices_and_context_window.json",
-  "litellmCommit": "ac7674625ceed298d6c411cc964f23aded63989d",
-  "capturedAt": "2026-11-21T06:27:53.422Z",
-  "sourceEntries": 7092,
+  "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/be10f54c391831c7cc1bf0001812616a7d74863f/model_prices_and_context_window.json",
+  "litellmCommit": "be10f54c391831c7cc1bf0001812616a7d74863f",
+  "capturedAt": "2026-12-02T06:40:11.271Z",
+  "sourceEntries": 7235,
   "models": {
     "chat-latest": {
       "short": {
@@ -33,16 +33,16 @@
     },
     "daybreak-blue-latest": {
       "short": {
-        "input": 0.000004,
-        "cachedInput": 4e-7,
-        "cacheWrite": 0.000005,
-        "output": 0.00002
+        "input": 0.000005,
+        "cachedInput": 5e-7,
+        "cacheWrite": 0.00000625,
+        "output": 0.00003
       },
       "long": {
-        "input": 0.000008,
-        "cachedInput": 8e-7,
-        "cacheWrite": 0.00001,
-        "output": 0.00003
+        "input": 0.00001,
+        "cachedInput": 0.000001,
+        "cacheWrite": 0.0000125,
+        "output": 0.000045
       }
     },
     "daybreak-red-latest": {
@@ -684,16 +684,16 @@
     },
     "gpt-5.6": {
       "short": {
-        "input": 0.000004,
-        "cachedInput": 4e-7,
-        "cacheWrite": 0.000005,
-        "output": 0.00002
+        "input": 0.000005,
+        "cachedInput": 5e-7,
+        "cacheWrite": 0.00000625,
+        "output": 0.00003
       },
       "long": {
-        "input": 0.000008,
-        "cachedInput": 8e-7,
-        "cacheWrite": 0.00001,
-        "output": 0.00003
+        "input": 0.00001,
+        "cachedInput": 0.000001,
+        "cacheWrite": 0.0000125,
+        "output": 0.000045
       }
     },
     "gpt-5.6-cyber": {
@@ -726,16 +726,16 @@
     },
     "gpt-5.6-sol": {
       "short": {
-        "input": 0.000004,
-        "cachedInput": 4e-7,
-        "cacheWrite": 0.000005,
-        "output": 0.00002
+        "input": 0.000005,
+        "cachedInput": 5e-7,
+        "cacheWrite": 0.00000625,
+        "output": 0.00003
       },
       "long": {
-        "input": 0.000008,
-        "cachedInput": 8e-7,
-        "cacheWrite": 0.00001,
-        "output": 0.00003
+        "input": 0.00001,
+        "cachedInput": 0.000001,
+        "cacheWrite": 0.0000125,
+        "output": 0.000045
       }
     },
     "gpt-5.6-terra": {
