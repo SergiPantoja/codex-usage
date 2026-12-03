@@ -1,8 +1,8 @@
 {
-  "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/be10f54c391831c7cc1bf0001812616a7d74863f/model_prices_and_context_window.json",
-  "litellmCommit": "be10f54c391831c7cc1bf0001812616a7d74863f",
-  "capturedAt": "2026-12-02T06:40:11.271Z",
-  "sourceEntries": 7235,
+  "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/8b384e443c24941570d01b5879a42a490cd90523/model_prices_and_context_window.json",
+  "litellmCommit": "8b384e443c24941570d01b5879a42a490cd90523",
+  "capturedAt": "2026-12-03T06:41:35.458Z",
+  "sourceEntries": 7259,
   "models": {
     "chat-latest": {
       "short": {
@@ -790,7 +790,7 @@
       "long": {
         "input": 0.00004,
         "cachedInput": 0.000004,
-        "cacheWrite": null,
+        "cacheWrite": 0.00005,
         "output": 0.00015
       }
     },
