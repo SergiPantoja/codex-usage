@@ -1,8 +1,8 @@
 {
-  "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/04f1b9478b7c52c3eb44930ea54b8b4d72d74a9f/model_prices_and_context_window.json",
-  "litellmCommit": "04f1b9478b7c52c3eb44930ea54b8b4d72d74a9f",
-  "capturedAt": "2026-12-12T06:32:55.675Z",
-  "sourceEntries": 7501,
+  "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/cc12471ee87f9d0eb0e304de3b830d0fbb8196d7/model_prices_and_context_window.json",
+  "litellmCommit": "cc12471ee87f9d0eb0e304de3b830d0fbb8196d7",
+  "capturedAt": "2026-12-22T06:28:20.272Z",
+  "sourceEntries": 7679,
   "models": {
     "chat-latest": {
       "short": {
@@ -907,6 +907,20 @@
       }
     },
     "gpt-6.3-astra": {
+      "short": {
+        "input": 0.000008,
+        "cachedInput": 4e-7,
+        "cacheWrite": 0.00001,
+        "output": 0.00004
+      },
+      "long": {
+        "input": 0.000016,
+        "cachedInput": 8e-7,
+        "cacheWrite": 0.00002,
+        "output": 0.00006
+      }
+    },
+    "gpt-6.3-astra-law": {
       "short": {
         "input": 0.000008,
         "cachedInput": 4e-7,
